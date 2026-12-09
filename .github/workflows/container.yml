@@ -83,7 +83,7 @@ jobs:
 
             - name: 'Push to GHCR'
               id: push
-              uses: redhat-actions/push-to-registry@9986a6552bc4571882a4a67e016b17361412b4df # v2.7.1
+              uses: redhat-actions/push-to-registry@8574edeb4472e7345a0730cd12948183718000d3 # v3.0.1
               env:
                   REGISTRY_USER: ${{ github.actor }}
                   REGISTRY_PASSWORD: ${{ secrets.GITHUB_TOKEN }}
